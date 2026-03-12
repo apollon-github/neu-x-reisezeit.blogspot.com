@@ -403,6 +403,11 @@ h3.post-title a:hover {
   color: $(widget.text.color);
 }
 
+/* Reiseauswahl-Dropdown ausblenden */
+.sidebar #HTML1 {
+  display: none;
+}
+
 
 .sidebar .widget a:link {
   color: $(widget.link.color);
